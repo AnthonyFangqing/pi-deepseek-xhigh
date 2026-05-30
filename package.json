@@ -1,0 +1,18 @@
+{
+  "name": "pi-deepseek-xhigh",
+  "version": "1.0.0",
+  "description": "Automatically set xhigh reasoning when switching to DeepSeek V4 Pro through the official provider",
+  "type": "module",
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "keywords": ["pi-package", "deepseek", "thinking", "reasoning", "extension"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AnthonyFangqing/pi-deepseek-xhigh.git"
+  }
+}
